@@ -1,0 +1,18 @@
+# Ignore data folder
+_Data/
+
+# Ignore common data files
+*.csv
+*.parquet
+*.feather
+*.pkl
+*.xlsx
+
+# Ignore env files
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Mac
+.DS_Store
